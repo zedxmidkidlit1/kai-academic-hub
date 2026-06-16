@@ -1,0 +1,6 @@
+{
+  "name": "KAI Academic Hub",
+  "description": "An atmospheric, ethereal task, learning, and AI generation portfolio companion called KAI, styled in desaturated sage and forest deep glassmorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Epilogue", sans-serif;
+  
+  --color-background: #101413;
+  --color-primary: #bacbbe;
+  --color-on-primary-container: #243229;
+  --color-secondary-container: #3f4c42;
+  --color-on-background: #dfe3e0;
+  --color-on-surface: #dfe3e0;
+  --color-on-surface-variant: #c3c8c2;
+  --color-surface-container: #1c211f;
+  --color-surface-container-low: #181d1b;
+  --color-surface-container-high: #262b29;
+  --color-surface-container-highest: #313634;
+  --color-surface-variant: #313634;
+  --color-outline-variant: #434844;
+  --color-error: #ffb4ab;
+  
+  --spacing-stack-sm: 8px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-lg: 32px;
+  --spacing-unit: 4px;
+}
+
+/* Material Symbols Integration */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* Dynamic custom typography sizes matching the JSON theme spec */
+.text-display-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.text-display-lg-mobile {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.text-headline-md {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.text-body-lg {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.text-body-md {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.text-label-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+/* Liquid Ethereal Motion Shaders */
+@keyframes slow-drift {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(3%, -3%) scale(1.06); }
+  66% { transform: translate(-2%, 4%) scale(0.94); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; transform: scale(0.95); filter: blur(25px); }
+  50% { opacity: 0.8; transform: scale(1.05); filter: blur(35px); }
+}
+
+.animate-drift {
+  animation: slow-drift 18s ease-in-out infinite;
+}
+
+.animate-drift-reverse {
+  animation: slow-drift 22s ease-in-out infinite reverse;
+}
+
+.animate-glow {
+  animation: pulse-glow 5s ease-in-out infinite;
+}
+
+/* Glassmorphism Classes */
+.foggy-glass {
+  background: rgba(186, 203, 190, 0.04);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 0.5px solid rgba(223, 227, 224, 0.08);
+}
+
+.foggy-glass-strong {
+  background: rgba(186, 203, 190, 0.09);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(223, 227, 224, 0.14);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-pill-active {
+  background: rgba(255, 255, 255, 0.95);
+  color: #101413;
+}
+
+/* Custom Scrollbar concealment */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
